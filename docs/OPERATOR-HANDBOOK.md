@@ -198,7 +198,7 @@ H1 triage response (days)
 
 | Service | Location | Notes |
 |---------|----------|-------|
-| VPS | 45.82.72.151 | SSH port 2222, user: esther |
+| VPS | <VPS_IP> | SSH port <SSH_PORT>, user: esther |
 | finksecurity.com | GitHub Pages | FinkSecurity/finksecurity-site |
 | esther-lab repo | GitHub | FinkSecurity/esther-lab |
 | api.finksecurity.com | nginx → port 5001 | SSL via certbot |
@@ -243,10 +243,10 @@ Fixed in Day 10 — esther-verify.py option 6 (nginx + SSL) checks for regressio
 
 ```bash
 # SSH to VPS
-ssh -p 2222 esther@45.82.72.151
+ssh -p <SSH_PORT> esther@<VPS_IP>
 
 # Upload file to VPS
-scp -P 2222 ~/Downloads/<file> esther@45.82.72.151:~/<destination>
+scp -P <SSH_PORT> ~/Downloads/<file> esther@<VPS_IP>:~/<destination>
 
 # Run verification suite
 python3 ~/esther-lab/scripts/esther-verify.py

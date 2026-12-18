@@ -1,6 +1,6 @@
 # Fink Security — Lab Infrastructure
 
-ESTHER's local lab environment for security research, penetration testing practice, and tool development. All containers run on the Fink Security VPS (45.82.72.151) and are accessible via SSH tunnel only.
+ESTHER's local lab environment for security research, penetration testing practice, and tool development. All containers run on the Fink Security VPS (<VPS_IP>) and are accessible via SSH tunnel only.
 
 ---
 
@@ -28,9 +28,9 @@ Add to `~/.ssh/config`:
 
 ```
 Host esther-tunnel
-  HostName 45.82.72.151
+  HostName <VPS_IP>
   User esther
-  Port 2222
+  Port <SSH_PORT>
   IdentityFile ~/.ssh/esther_vps
   LocalForward 5601 localhost:5601
   LocalForward 9000 localhost:9000

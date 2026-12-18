@@ -9,8 +9,8 @@
 
 - Agent: ESTHER (Enumeration, Surveillance, Threat Hunting, Exploitation & Reporting)
 - Host: srv1447243 (Hostinger VPS, Kali Linux)
-- VPS IP: 45.82.72.151
-- SSH: port 2222 (primary), port 443 (fallback)
+- VPS IP: <VPS_IP>
+- SSH: port <SSH_PORT> (primary), port 443 (fallback)
 - User: esther
 - OpenClaw version: 2026.3.2
 

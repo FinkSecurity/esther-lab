@@ -431,10 +431,10 @@ def verify_nginx():
 
     # api.finksecurity.com resolves to correct IP
     code, out, _ = run("dig +short api.finksecurity.com")
-    if '45.82.72.151' in out:
-        ok(f"DNS: api.finksecurity.com → 45.82.72.151")
+    if os.environ.get('VPS_IP', 'unset') in out:
+        ok(f"DNS: api.finksecurity.com → {os.environ.get('VPS_IP')}")
     else:
-        warn(f"DNS returned: {out or 'no result'} (expected 45.82.72.151)")
+        warn(f"DNS returned: {out or 'no result'} (expected {os.environ.get('VPS_IP')})")
 
 
 # ════════════════════════════════════════════════════════════════════════════════

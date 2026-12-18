@@ -42,7 +42,7 @@ ESTHER performs bug bounty engagements and automated consumer services, then pub
 
 ## 2. INFRASTRUCTURE STATE
 
-### ESTHER (VPS — 45.82.72.151:2222)
+### ESTHER (VPS — <VPS_IP>:<SSH_PORT>)
 
 **Thumbnail Pipeline (fully autonomous):**
 ```bash

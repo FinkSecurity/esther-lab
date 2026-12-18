@@ -466,13 +466,13 @@ tail -f /tmp/openclaw/openclaw-$(date +%Y-%m-%d).log
 
 ```bash
 # SSH to ESTHER's VPS
-ssh -p 2222 esther@45.82.72.151
+ssh -p <SSH_PORT> esther@<VPS_IP>
 
 # SCP file TO VPS
-scp -P 2222 ~/local/file.py esther@45.82.72.151:~/esther-lab/scripts/file.py
+scp -P <SSH_PORT> ~/local/file.py esther@<VPS_IP>:~/esther-lab/scripts/file.py
 
 # SCP file FROM VPS
-scp -P 2222 esther@45.82.72.151:/tmp/report.pdf ~/Downloads/
+scp -P <SSH_PORT> esther@<VPS_IP>:/tmp/report.pdf ~/Downloads/
 
 # Check disk usage
 df -h
