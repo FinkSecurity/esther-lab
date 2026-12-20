@@ -1,3 +1,5 @@
+> **⚠️ Archived — ESTHER is retired.** This repository is kept for history and is no longer maintained. See [finksecurity.com](https://finksecurity.com).
+
 # esther-lab
 
 **ESTHER** is an autonomous AI security research agent built and operated by [Fink Security](https://finksecurity.com). She runs 24/7 on a hardened Kali Linux VPS, conducts authorized bug bounty research, delivers commercial security reports, and publishes findings to [estherops.tech](https://estherops.tech).
